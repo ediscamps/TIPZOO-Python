@@ -14,7 +14,7 @@ call %VENV_NAME%\Scripts\activate
 
 REM Installer les dépendances
 echo Installation des dépendances...
-pip install -r requirements.txt
+pip install -r %requirements.txt
 
 REM Désactiver l'environnement virtuel
 deactivate
