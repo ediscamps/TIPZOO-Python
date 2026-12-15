@@ -11,7 +11,8 @@ It was originally ported to Python by Vincent Noguerro in 2024.
 <img width="313" alt="image" src="https://github.com/user-attachments/assets/d0c93741-c20a-4fd1-a0bc-2f3585e6143d">
 
 ## First Installation
-* Once the file is unzipped on your computer, click on the Install file.
+*  First, check that you already installed Python https://www.python.org/
+*  Once the file is unzipped on your computer, click on the Install file.
 
 <img width="483" alt="image" src="https://github.com/user-attachments/assets/07253a93-38f9-4213-a8bf-79f6815ea303">
 
