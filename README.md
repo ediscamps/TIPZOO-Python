@@ -20,7 +20,7 @@ It was originally ported to Python by Vincent Noguerro in 2024.
 The installation might take some time. You need to wait until the command prompt disappears.
 
 * You can then delete this file as well as the requirements.txt file.
-* 
+  
 ## Launching TIPZOO-Python
 * You just need to click on the tipzoo file.
   
