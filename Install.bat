@@ -14,7 +14,13 @@ call %VENV_NAME%\Scripts\activate
 
 REM Installer les dépendances
 echo Installation des dépendances...
-pip install -r %requirements.txt
+pip install numpy
+pip install pandas
+pip install pillow
+pip install python-dateutil
+pip install pytz
+pip install six
+pip install tzdata
 
 REM Désactiver l'environnement virtuel
 deactivate
