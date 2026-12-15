@@ -1,7 +1,10 @@
-# TIPZOO https://tipzoo.cnrs.fr
 This is a Python version of the TIPZOO-FMP interface: it does not provide all the features of TIPZOO, but will allow you to record bones without using FileMaker Pro.
 
-It was originally ported to Python by Vincent Noguerro in 2024, and slightly corrected/updated since then by Emmanuel Discamps.
+It was originally ported to Python by Vincent Noguerro in 2024, and being corrected since then by Emmanuel Discamps. 
+
+### AS OF DECEMBER 2026, THE SOFTWARE IS STILL BUGGY, AND I WOULD NOT RECOMMEND USING IT FOR ANALYSING BONE COLLECTIONS... TIPZOO-FMP is the only up to date version available at the moment.
+
+
 
 ## How to download TIPZOO-Python?
 * From GitHub, you can click on the blue <> Code button.
